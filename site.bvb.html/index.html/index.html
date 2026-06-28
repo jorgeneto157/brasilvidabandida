@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasil RP | Cidade Roleplay</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #111;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+  color: #ff2d2d;
+  font-size: 20px;
+}
+
+.nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.nav a:hover {
+  opacity: 1;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(90deg, #ff0000, #6a00ff);
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 30px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #2a2a2a;
+  transform: translateY(-5px);
+}
+
+/* WHITELIST */
+input, textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+textarea {
+  height: 80px;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  background: #111;
+  font-size: 12px;
+  opacity: 0.7;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="logo">🔥 BRASIL RP</div>
+  <div class="nav">
+    <a href="#sobre">Sobre</a>
+    <a href="#faccoes">Facções</a>
+    <a href="#regras">Regras</a>
+    <a href="#whitelist">Whitelist</a>
+    <a href="#vip">VIP</a>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>BRASIL RP</h1>
+  <p>O servidor mais imersivo de Roleplay da cidade</p>
+  <a class="btn" href="#whitelist">ENTRAR AGORA</a>
+</div>
+
+<section id="sobre">
+  <h2>🎮 Sobre o servidor</h2>
+  <p>Economia realista, facções organizadas, polícia ativa e uma cidade totalmente imersiva.</p>
+</section>
+
+<section id="faccoes">
+  <h2>🔫 Facções</h2>
+  <div class="cards">
+    <div class="card">PCC</div>
+    <div class="card">TCP</div>
+    <div class="card">CV</div>
+    <div class="card">ROTA</div>
+    <div class="card">PMESP</div>
+  </div>
+</section>
+
+<section id="regras">
+  <h2>📜 Regras básicas</h2>
+  <div class="cards">
+    <div class="card">❌ Sem RDM</div>
+    <div class="card">❌ Sem VDM</div>
+    <div class="card">❌ Sem Forçar RP</div>
+    <div class="card">✔ Respeitar staff</div>
+  </div>
+</section>
+
+<section id="whitelist">
+  <h2>📝 Whitelist</h2>
+
+  <form>
+    <input type="text" placeholder="Seu nome"><br>
+    <input type="number" placeholder="Idade"><br>
+    <textarea placeholder="Conte sua história no RP"></textarea><br>
+    <button class="btn">Enviar candidatura</button>
+  </form>
+</section>
+
+<section id="vip">
+  <h2>💎 VIP</h2>
+  <div class="cards">
+    <div class="card">VIP Bronze</div>
+    <div class="card">VIP Prata</div>
+    <div class="card">VIP Ouro</div>
+  </div>
+  <p>Benefícios exclusivos dentro da cidade!</p>
+</section>
+
+<section>
+  <h2>🚀 Discord</h2>
+  <p>Entre na nossa comunidade e comece sua jornada RP</p>
+  <a class="btn" href="#">Entrar no Discord</a>
+</section>
+
+<footer>
+  © 2026 Brasil RP - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
